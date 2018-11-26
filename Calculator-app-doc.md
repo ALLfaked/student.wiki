@@ -2,7 +2,7 @@
 The calculator app is an application in iPhone6.
 
 ## Prerequisites
-Run the calculator app
+iPhone6 and running calculator app.
 
 
 ## Steps for sum and subtract
