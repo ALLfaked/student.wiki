@@ -1,8 +1,12 @@
 ## Concept
 The calculator app is an application in iPhone6.
 
+## Prerequisites
+Run the calculator app
+
+
 ## Steps for sum and subtract
-First open the app and in order to sum 1+1 you need to:
+In order to sum 1+1 you need to:
 
 1. Press on the '1' button.
 2. Press on the '+' sign.
